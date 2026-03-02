@@ -1,97 +1,5 @@
-Harness engineering: leveraging Codex in an agent-first world | OpenAI
+# Harness engineering: leveraging Codex in an agent-first world | OpenAI
 
-[Skip to main content](#main)
-
-Log in
-
-Switch to
-
-* [ChatGPT(opens in a new window)](https://chatgpt.com/)
-* [Sora(opens in a new window)](https://sora.com/)
-* [API Platform(opens in a new window)](https://platform.openai.com/)
-
-* [Research](/research/index/)
-* [Safety](/safety/)
-* [For Business](/business/)
-* [For Developers](/api/)
-* [ChatGPT](https://chatgpt.com/overview)
-* [Sora](/sora/)
-* [Codex](/codex/)
-* [Stories](/stories/)
-* [Company](/about/)
-* [News](/news/company-announcements/)
-
-* Research
-
-  Back to main menu
-
-  + [Research Index](/research/index/)
-  + [Research Overview](/research/)
-  + [Research Residency](/residency/)
-  + [OpenAI for Science](/science/)
-  + Latest Advancements
-  + [GPT-5.2](/index/introducing-gpt-5-2/)
-  + [GPT-5.1](/index/gpt-5-1/)
-  + [Sora 2](/index/sora-2/)
-  + [GPT-5](/index/introducing-gpt-5/)
-  + [OpenAI o3 and o4-mini](/index/introducing-o3-and-o4-mini/)
-  + [GPT-4.5](/index/introducing-gpt-4-5/)
-* Safety
-
-  Back to main menu
-
-  + [Safety Approach](/safety/)
-  + [Security & Privacy](/security-and-privacy/)
-* For Business
-
-  Back to main menu
-
-  + [Business Overview](/business/)
-  + [Enterprise](/business/frontier/)
-  + [Startups](/startups/)
-  + [Solutions](/solutions/)
-  + [Learn](/business/learn/)
-  + [App Integrations](/business/apps/)
-  + [ChatGPT Pricing](/business/chatgpt-pricing/)
-  + [API Pricing](/api/pricing/)
-  + [Contact Sales](/contact-sales/)
-* For Developers
-
-  Back to main menu
-
-  + [API Platform](/api/)
-  + [API Pricing](/api/pricing/)
-  + [Agents](/agent-platform/)
-  + [Codex](/codex/)
-  + [Open Models](/open-models/)
-  + [Community(opens in a new window)](https://community.openai.com/)
-* [ChatGPT](https://chatgpt.com/overview)
-
-  Back to main menu
-
-  + [Explore ChatGPT](https://chatgpt.com/overview)
-  + [Business](https://chatgpt.com/for-business/team)
-  + [Enterprise](https://chatgpt.com/for-business/enterprise)
-  + [Education](https://chatgpt.com/for-business/education)
-  + [Pricing](https://chatgpt.com/pricing)
-  + [Download](https://chatgpt.com/download)
-* [Sora](/sora/)
-* [Codex](/codex/)
-* [Stories](/stories/)
-* Company
-
-  Back to main menu
-
-  + [About Us](/about/)
-  + [Our Charter](/charter/)
-  + [Foundation](/foundation/)
-  + [Careers](/careers/)
-  + [Brand Guidelines](/brand/)
-* [News](/news/company-announcements/)
-
-Log in
-
-OpenAI
 
 Table of contents
 
@@ -109,16 +17,12 @@ Table of contents
 
 February 11, 2026
 
-[Engineering](/news/engineering/)
 
 Harness engineering: leveraging Codex in an agent-first world
 =============================================================
 
 By Ryan Lopopolo, Member of the Technical Staff
 
-Loading…
-
-Share
 
 Over the past five months, our team has been running an experiment: building and shipping an internal beta of a software product with **0 lines of manually-written code**.
 
@@ -497,33 +401,6 @@ Author
 
 [Ryan Lopopolo](/news/?author=ryan-lopopolo#results)
 
-Acknowledgements
-----------------
-
-Special thanks to Victor Zhu and Zach Brock who contributed to the post, as well as to the entire team that built this new product.
-
-Keep reading
-------------
-
-[View all](/news/engineering/)
-
-![fin eng (credits) > card image](https://images.ctfassets.net/kftzwdyauwt9/7KaQ6wtBIG57umRltvuiea/f9530c5e10c107eaeee7d5bdb9f05b7a/FinEng_ArtCard.png?w=3840&q=90&fm=webp)
-
-[Beyond rate limits: scaling access to Codex and Sora
-
-EngineeringFeb 13, 2026](/index/beyond-rate-limits/)
-
-![Codex harness > card image](https://images.ctfassets.net/kftzwdyauwt9/1ySMLVHmxPk6E4hDn2Elef/4993bb3eafa6bca34f1de8c65f48bf9d/OAI_Unlocking_the_Codex_harness_Art_Card_1x1.png?w=3840&q=90&fm=webp)
-
-[Unlocking the Codex harness: how we built the App Server
-
-EngineeringFeb 4, 2026](/index/unlocking-the-codex-harness/)
-
-![kepler > card image](https://images.ctfassets.net/kftzwdyauwt9/2o8MnY1LncoqZZlWmDgJgL/1d0e33ec08b3fdd636fc698309abc39f/oai_in-house_data_agent_Art_Card_1x1.png?w=3840&q=90&fm=webp)
-
-[Inside OpenAI’s in-house data agent
-
-EngineeringJan 29, 2026](/index/inside-our-in-house-data-agent/)
 
 Our Research
 
